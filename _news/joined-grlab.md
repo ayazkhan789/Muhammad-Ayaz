@@ -7,4 +7,4 @@ inline: true
 related_posts: false
 ---
 
-Joined the [Graphics Realization Lab](https://grlab.cau.ac.kr/) at Chung-Ang University as an MS student and Research Assistant.
+Joined the [Graphics Realization Lab (GRLab)](https://grlab.cau.ac.kr/) at Chung-Ang University as an M.Eng. student and Research Assistant.

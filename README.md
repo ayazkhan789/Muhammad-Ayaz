@@ -1,8 +1,8 @@
 # Muhammad Ayaz — Academic Website
 
-Source for the academic website of **Muhammad Ayaz**, Research Assistant and MS student at the Graphics Realization Lab (GRLab), Chung-Ang University, Seoul, Republic of Korea.
+Source for the academic website of **Muhammad Ayaz**, M.Eng. student and Research Assistant at the Graphics Realization Lab (GRLab), Chung-Ang University, Seoul, Republic of Korea.
 
-The site presents research in computer vision, multimodal AI, vision-language models, affective computing, fire and smoke understanding, disaster scene understanding, and medical AI.
+The site covers computer vision and multimodal AI, including vision-language models for disaster response, medical image understanding, and fire and smoke segmentation.
 
 ## Local development
 
@@ -18,9 +18,8 @@ Open `http://localhost:4000` after the server starts.
 ## Content
 
 - `_pages/about.md` — biography and homepage research overview
-- `_pages/research.md` — research directions and projects
 - `_pages/publications.md` and `_bibliography/papers.bib` — publications and manuscript status
-- `_data/cv.yml` — web CV
+- `assets/pdf/Muhammad_Ayaz_CV.pdf` — CV linked from the CV page
 - `_news/` — dated academic updates
 
 ## Deployment
